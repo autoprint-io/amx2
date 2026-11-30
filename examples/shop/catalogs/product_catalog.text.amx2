@@ -1,0 +1,9 @@
+$product_catalog
+@Material: id, name, manufacturer
+poster-paper-200, Poster paper 200 g/m2, -
+vinyl-matte, Matte vinyl, -
+foam-board-5, Foam board 5 mm, -
+@Product: id, name
+poster@1, Poster
+sticker@1, Sticker
+sign@1, Rigid sign

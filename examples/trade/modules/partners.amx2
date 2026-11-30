@@ -1,0 +1,4 @@
+$partners
+Organization: id id, name text, tax_id text?, status active|inactive = active
+PostalAddress: id id, organization Organization, street text, city text, postal_code text?, country text
+Person: id id, organization Organization?, full_name text, email text?, languages text[]

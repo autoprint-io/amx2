@@ -1,0 +1,6 @@
+AMX/2 data. @Name: a, b starts a table; each line after it is one record, with its values of a, b in that order.
+If Name is an entity, a and b are fields of it. If not, the header gives each column a type (a text, b int) and Name is a catalog record type.
+In a header, a = v gives every record that value; {b} inside a value stands for the record's value of b; a name that is not a field is local, for use in {} only.
+A field that is not in the header takes its default, or has no value.
+Values: - is no value, a|b a list, k=v|k=v a map, [] an empty list, {} an empty map; a reference is the id of the record; text that holds a comma goes in "double quotes".
+A file <catalog>.text.amx2 has the same tables with the names and descriptions; its first column is the key of the record.

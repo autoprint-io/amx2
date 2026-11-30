@@ -1,0 +1,4 @@
+Party.name	Name the party is known by; not always its legal name.	unreviewed
+Party.tax_country	Country that issued the tax identifier.	unreviewed
+PartyRole.since	Date from which the role holds.	unreviewed
+AddressSnapshot.opening_hours	When deliveries are accepted, as the customer wrote it.	unreviewed

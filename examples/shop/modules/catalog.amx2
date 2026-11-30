@@ -1,0 +1,4 @@
+$catalog
+Material: id id readable, name text nonempty, thickness_mm decimal? in mm > 0, width_mm decimal in mm > 0, weight decimal? in g/m2 > 0, manufacturer text?
+Product: id id readable, code text nonempty unique, name text nonempty, material Material?, unit (piece), min_quantity int >= 1 = 1
+ProductOption: id id readable, product Product, code text, data_type decimal|integer|boolean|enum, unit text?, required bool, values text[], unique(product,code)

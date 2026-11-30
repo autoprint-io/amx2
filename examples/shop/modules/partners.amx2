@@ -1,0 +1,8 @@
+$partners
+Party: id id, code text nonempty unique, kind organization|person, name text nonempty, legal_name text?, tax_id text?, tax_country text? iso_3166_1, active bool = true
+PartyRole: id id, party Party, role customer|supplier|carrier, since local_date?, unique(party,role)
+Contact: id id, party Party, name text nonempty, email text?, language text? bcp_47
+Address: id id, party Party, label text nonempty, street text, city text, postal_code text?, country text iso_3166_1
+AddressSnapshot: value, label text, street text, city text, postal_code text?, country text iso_3166_1, opening_hours text?
+ContactSnapshot: value, name text, email text?
+PartySnapshot: value, name text, tax_id text?, contact ContactSnapshot?, address AddressSnapshot

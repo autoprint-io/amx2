@@ -1,0 +1,11 @@
+$pricing_catalog
+@CostCategory: id, name text, description text
+material, Material, "Sheets, rolls and other goods."
+labour, Labour, Time of the workers.
+shipping, Shipping, Carriage to the customer.
+@PricePolicy: id, description text = "Prices rounded half up on each line."
+EUR-line-half-up@1
+GBP-line-half-up@1
+@Glossary: id id readable, description text
+net, Amount before tax.
+gross, Amount after tax.

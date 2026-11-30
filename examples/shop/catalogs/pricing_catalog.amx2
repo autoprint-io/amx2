@@ -1,0 +1,12 @@
+$pricing_catalog
+@CostCategory: id id readable, units Unit[]
+material, m2|piece
+labour, hour
+shipping, piece|kg
+@PricePolicy: id id readable, currency text iso_4217, money_scale int >= 0 <= 6, rounding (half_up), tax_rounding (per_line)
+EUR-line-half-up@1, EUR, 2, half_up, per_line
+GBP-line-half-up@1, GBP, 2, half_up, per_line
+@PriceBreak: category CostCategory, n, id = {category}:{n}, min_quantity int >= 1, factor decimal > 0 <= 1
+material, 1, 1, 1
+material, 2, 100, 0.9
+labour, 1, 1, 1

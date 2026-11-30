@@ -1,0 +1,2 @@
+Invoice.customer	Copy of the customer as it was when the invoice was issued.	unreviewed
+Invoice.scope	The only scope today: an internal reference document.	unreviewed

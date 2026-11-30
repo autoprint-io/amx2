@@ -1,0 +1,17 @@
+$unit_catalog
+@UnitDimension: id, name text, description text
+length, Length, "Widths, heights and lengths."
+area, Area, Surface of a product or a material.
+mass, Mass, Weight of goods.
+count, Count, Whole items.
+time, Time, Work time.
+surface_density, Surface density, Mass per area of a sheet material.
+@Unit: id, name text
+mm, millimetre
+m, metre
+m2, square metre
+kg, kilogram
+g, gram
+piece, piece
+hour, hour
+g/m2, gram per square metre

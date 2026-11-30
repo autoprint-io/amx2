@@ -1,0 +1,7 @@
+$commercial
+CustomerRequest: id id, customer Organization, contact Person?, received_at instant, summary text
+Quote: id id, customer Organization, request CustomerRequest?, status draft|sent|accepted|rejected|expired, current_revision QuoteRevision
+QuoteRevision: id id, quote Quote, revision int, created_at instant, lines QuoteLine[], currency text, total decimal, valid_until local_date?
+QuoteLine: id id, revision QuoteRevision, product Product, quantity decimal, unit_price decimal, options map[text,text]
+SalesOrder: id id, quote Quote?, customer Organization, number text, ordered_at instant, delivery_address PostalAddress?
+Invoice: id id, order SalesOrder, number text, issued_at instant, total decimal, files (pdf|xml)[]

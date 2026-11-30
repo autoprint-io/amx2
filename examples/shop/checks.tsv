@@ -1,0 +1,8 @@
+unique	No two records of the entity have the same value.
+nonempty	The text has at least one character that is not white space.
+iso_3166_1	ISO 3166-1 alpha-2 country code: two capital letters, such as FR.
+iso_4217	ISO 4217 alphabetic currency code: three capital letters, such as EUR.
+bcp_47	BCP 47 language tag, such as en or en-GB.
+iana_time_zone	Name of a zone in the IANA time zone database, such as Europe/Paris.
+currency_scale	The value has no more decimals than the currency of its document allows.
+readable	On an id: a readable text code that is assigned, composed or imported; an id without this mark is a generated identifier (UUID).

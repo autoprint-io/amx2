@@ -1,0 +1,9 @@
+{
+  "name": "amx2-o200k-counter",
+  "private": true,
+  "description": "Counts o200k_base tokens with the js-tiktoken package. Used by tools/count_tokens.py when Python tiktoken cannot load its encoding.",
+  "type": "module",
+  "dependencies": {
+    "js-tiktoken": "1.0.21"
+  }
+}

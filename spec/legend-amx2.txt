@@ -1,0 +1,8 @@
+AMX/2. One entity per line: Name: id id, field type, field type, ...
+Lowercase types are primitives: id text int decimal bool instant hash json quantity type_ref local_date duration uri.
+A Capitalized type is a reference to that entity.
+Words joined by | are enum values, never types: json|pdf|text.
+T[] or (a|b)[] is a list, set[T] a set, map[K,V] a map, oneof[A,B] either type.
+A trailing ? marks an optional field; all others are required.
+unique: no duplicates; = v: default.
+$x starts module x.

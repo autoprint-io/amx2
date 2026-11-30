@@ -1,0 +1,4 @@
+D001	agreed		The model is written in English, in the extended AMX/2 notation.
+D002	agreed	Company, Party	The company is a role of a party, so that its data is not written twice.
+D003	proposed	Material, StockUnit	Keep the definition of a material apart from the stock of it.
+D004	agreed	Unit, PricePolicy	Units and prices live in catalogs, not in the code.

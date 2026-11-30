@@ -1,0 +1,3 @@
+Material.thickness_mm	Thickness of the material.	unreviewed
+Material.weight	Mass per area.	unreviewed
+ProductOption.values	The values a customer can choose, for an enum option.	unreviewed

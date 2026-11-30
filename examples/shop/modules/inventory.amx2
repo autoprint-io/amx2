@@ -1,0 +1,4 @@
+$inventory
+StockLocation: id id, code text nonempty unique, parent StockLocation?
+StockUnit: id id, material Material, location StockLocation, quantity decimal >= 0, received_at local_date, /value decimal >= 0
+StockMovement: id id, unit StockUnit, moved_at instant, quantity decimal, reason receipt|issue|count, reverses StockMovement? unique, content_hash hash?

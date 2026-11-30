@@ -1,0 +1,3 @@
+StockUnit.value	Quantity times the latest cost of the material; computed, never stored.	unreviewed
+StockMovement.reverses	The movement that this one cancels; a movement is cancelled at most once.	unreviewed
+StockMovement.content_hash	Hash of the document that justifies the movement.	unreviewed

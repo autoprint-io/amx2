@@ -1,0 +1,19 @@
+$product_catalog
+@Material: id, width_mm, thickness_mm, weight
+poster-paper-200, 1270, -, 200
+vinyl-matte, 1370, 0.08, -
+foam-board-5, 1000, 5, -
+@Product: id, code = {id}, material, unit = piece
+poster@1, poster-paper-200
+sticker@1, vinyl-matte
+sign@1, foam-board-5
+@ProductOption: product = poster@1, id = {product}:{code}, code, data_type, unit, required, values
+width_mm, decimal, mm, true, []
+height_mm, decimal, mm, true, []
+finish, enum, -, false, matte|gloss
+@ProductOption: product = sticker@1, id = {product}:{code}, code, data_type, unit, required, values
+cut, enum, -, true, kiss|through
+@Keyword: word text unique, product Product
+poster, poster@1
+sticker, sticker@1
+label, sticker@1

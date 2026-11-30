@@ -1,0 +1,17 @@
+$unit_catalog
+@UnitDimension: id id readable, base_unit Unit
+length, m
+area, m2
+mass, kg
+count, piece
+time, hour
+surface_density, g/m2
+@Unit: id id readable, dimension UnitDimension, factor decimal?, ucum text?, aliases text[]
+mm, length, 0.001, mm, []
+m, length, 1, m, metre|meter
+m2, area, 1, m2, square_metre
+kg, mass, 1, kg, []
+g, mass, 0.001, g, []
+piece, count, 1, -, pcs
+hour, time, 1, h, hr|hours
+g/m2, surface_density, 1, g/m2, gsm

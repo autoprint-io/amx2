@@ -1,0 +1,3 @@
+Company.timezone	Time zone in which the company counts its days.	unreviewed
+SeriesCounter.period	Year of the counter.	unreviewed
+SeriesCounter.last_number	Last number given; the next document takes the next one.	unreviewed

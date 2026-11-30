@@ -1,0 +1,2 @@
+party_role_unique	PartyRole	Party roles	A party and role pair is unique; the same party can be customer and supplier.
+contact_of_party	Contact, Party	Contacts	A contact acts only for its own party.

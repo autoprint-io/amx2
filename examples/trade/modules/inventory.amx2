@@ -1,0 +1,6 @@
+$inventory
+Product: id id, code text unique, name text, material Material?, tags set[text], attributes map[text,text], price_basis piece|area|length = piece
+Material: id id, name text, width quantity, kind paper|film|board, supplier Organization?
+StockLocation: id id, code text unique, parent StockLocation?
+StockUnit: id id, material Material, location StockLocation, quantity decimal, received_at local_date, lot text?
+StockMovement: id id, unit StockUnit, moved_at instant, quantity decimal, reason oneof[SalesOrder,text], duration duration?, document uri?

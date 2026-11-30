@@ -1,0 +1,9 @@
+AMX/2 rules
+%status=proposal
+%for=example.trade@1.0
+R001: unique(QuoteRevision, quote, revision)
+R002: positive(QuoteRevision.revision)
+R003: positive(QuoteLine.quantity)
+R004: nonnegative(QuoteLine.unit_price)
+R005: same(SalesOrder.customer, SalesOrder.quote.customer)
+R006: not_before(Invoice.issued_at, Invoice.order.ordered_at)

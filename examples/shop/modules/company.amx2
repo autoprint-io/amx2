@@ -1,0 +1,4 @@
+$company
+Company: id id readable, party Party unique, currency text iso_4217, timezone text iana_time_zone, default_language text bcp_47
+DocumentSeries: id id, company Company, code text nonempty, document quote|order|invoice, unique(company,code)
+SeriesCounter: key(series,period), series DocumentSeries, period int >= 2000 <= 9999, last_number int >= 0 = 0

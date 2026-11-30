@@ -1,0 +1,15 @@
+entity	review	meaning
+Organization	unreviewed	A company or another body that buys from or sells to the shop.
+PostalAddress	unreviewed	A postal address of an organization.
+Person	unreviewed	A person, who may act for an organization.
+CustomerRequest	unreviewed	A request for a quote, as the customer sent it.
+Quote	unreviewed	An offer to a customer; its content is in its revisions.
+QuoteRevision	unreviewed	One version of a quote, with its lines and total.
+QuoteLine	unreviewed	One product of a quote revision, with quantity and price.
+SalesOrder	unreviewed	An order that a customer placed, often from an accepted quote.
+Invoice	unreviewed	A bill for a sales order.
+Product	unreviewed	Something the shop sells.
+Material	unreviewed	A raw material that products are made from.
+StockLocation	unreviewed	A place where stock is kept; places can be nested.
+StockUnit	unreviewed	An amount of one material in one place.
+StockMovement	unreviewed	A change in the amount of a stock unit, with its reason.

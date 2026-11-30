@@ -1,0 +1,11 @@
+$company_catalog
+@Party: id, code, kind, name, tax_country
+5b2d8f40-1c3e-5a7b-9d0f-1e2a3b4c5d6e, OWN, organization, Example Shop, FR
+@Company: id, party, currency, timezone, default_language
+example-shop, 5b2d8f40-1c3e-5a7b-9d0f-1e2a3b4c5d6e, EUR, Europe/Paris, fr
+@DocumentSeries: company = example-shop, id, code, document
+8e9f0a1b-2c3d-5e4f-8a6b-7c8d9e0f1a2b, Q, quote
+9f0a1b2c-3d4e-5f6a-8b7c-8d9e0f1a2b3c, F, invoice
+@SeriesCounter: series, period, last_number
+8e9f0a1b-2c3d-5e4f-8a6b-7c8d9e0f1a2b, 2026, 41
+9f0a1b2c-3d4e-5f6a-8b7c-8d9e0f1a2b3c, 2026, 17

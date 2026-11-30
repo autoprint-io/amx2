@@ -1,0 +1,16 @@
+AMX/2 provenance
+%last_uid=E0014
+E0001 Organization
+E0002 PostalAddress
+E0003 Person
+E0004 CustomerRequest
+E0005 Quote
+E0006 QuoteRevision
+E0007 QuoteLine
+E0008 SalesOrder
+E0009 Invoice
+E0010 Product
+E0011 Material
+E0012 StockLocation
+E0013 StockUnit
+E0014 StockMovement

@@ -1,0 +1,18 @@
+AMX/2 index
+%catalog=example.trade
+%version=1.0
+%status=proposal
+Organization partners
+PostalAddress partners
+Person partners
+CustomerRequest commercial
+Quote commercial
+QuoteRevision commercial
+QuoteLine commercial
+SalesOrder commercial
+Invoice commercial
+Product inventory
+Material inventory
+StockLocation inventory
+StockUnit inventory
+StockMovement inventory

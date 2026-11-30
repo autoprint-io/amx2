@@ -1,0 +1,5 @@
+$device_catalog
+@Device: id id, name text nonempty, kind printer|cutter|laminator, max_width decimal in mm > 0
+3f6c2a10-8d4e-5b7a-9c1d-2e4f6a8b0c12, Roll printer, printer, 1600
+7a1b9c3d-2e4f-5a6b-8c7d-9e0f1a2b3c4d, Flatbed cutter, cutter, 2100
+c4d5e6f7-a8b9-5c0d-9e1f-2a3b4c5d6e7f, Cold laminator, laminator, 1650

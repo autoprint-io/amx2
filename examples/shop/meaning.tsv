@@ -1,0 +1,18 @@
+Party	A person or an organization with one identity; its roles are in PartyRole.	unreviewed
+PartyRole	One role that a party has, such as customer or supplier.	unreviewed
+Contact	A person who acts for a party, with the ways to reach that person.	unreviewed
+Address	A postal address of a party.	unreviewed
+AddressSnapshot	A frozen copy of an address, kept in a document.	unreviewed
+ContactSnapshot	A frozen copy of a contact, kept in a document.	unreviewed
+PartySnapshot	A frozen copy of a party, kept in a document.	unreviewed
+Company	The company that uses the system, as a role of a party.	unreviewed
+DocumentSeries	A numbering series of one kind of document of a company.	unreviewed
+SeriesCounter	The last number given in a series in one year.	unreviewed
+Material	A raw material that products are made from.	unreviewed
+Product	Something the shop sells.	unreviewed
+ProductOption	An option that a customer chooses for a product.	unreviewed
+StockLocation	A place where stock is kept; places can be nested.	unreviewed
+StockUnit	An amount of one material in one place.	unreviewed
+StockMovement	A change in the amount of a stock unit.	unreviewed
+Invoice	A bill to a customer.	unreviewed
+InvoiceLine	One line of an invoice.	unreviewed
